@@ -24,16 +24,16 @@ Designed to highlight **Java backend development skills**, this project demonstr
 
 ---
 
-## 📂 Project Structure
-src/main/java/com/samstrack ├── controller/     
-# REST endpoints (API layer) ├── service/         
-# Business logic (Service layer) ├── dao/             
-# Database operations (Data Access layer) ├── entity/          
-# JPA models (Persistence layer) ├── dto/             
-# Projection responses (Data Transfer Objects) ├── utility/         
-# Validation & helper functions └── exceptions/      
-# Custom error handling (Exception layer)
-
+## 📂 Project Structur
+src/main/java/com/samstrack
+ ├── controller/       # REST endpoints (API layer)
+ ├── service/          # Business logic (Service layer)
+ ├── repository/       # Database operations (Data Access layer using JPA/Hibernate)
+ ├── entity/           # JPA models (Persistence layer)
+ ├── dto/              # Data Transfer Objects (optimized responses/projections)
+ ├── utility/          # Validation & helper functions
+ └── exceptions/       # Custom error handling (Exception layer)
+ 
 ---
 
 ## 🚀 Features
